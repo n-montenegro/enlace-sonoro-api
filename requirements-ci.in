@@ -3,4 +3,4 @@
 #   pip install pip-tools
 #   pip-compile --generate-hashes --allow-unsafe --strip-extras --output-file requirements-lock.txt requirements-ci.in
 -r requirements.txt
-mutmut==3.8.1
+mutmut==3.10.0
